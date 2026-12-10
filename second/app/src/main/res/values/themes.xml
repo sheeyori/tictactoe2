@@ -1,0 +1,81 @@
+<resources>
+    <style name="Base.Theme.Ohae" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_secondary_container</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="fontFamily">@font/nunito</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Ohae.Dialog</item>
+        <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
+        <item name="android:windowLightNavigationBar">?attr/isLightTheme</item>
+    </style>
+    <style name="Theme.Ohae" parent="Base.Theme.Ohae" />
+    <style name="Ohae.History.Filter" parent="Widget.Material3.Chip.Filter">
+        <item name="android:fontFamily">@font/nunito_semibold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="ensureMinTouchTargetSize">true</item>
+    </style>
+    <style name="Ohae.Title" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">@font/nunito_bold</item>
+        <item name="fontFamily">@font/nunito_bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Ohae.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="fontFamily">@font/nunito</item>
+        <item name="android:textColor">@color/on_surface_variant</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+    <style name="Ohae.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardBackgroundColor">@color/surface_card</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+    <style name="TextAppearance.Ohae.Toolbar" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/nunito_semibold</item>
+        <item name="fontFamily">@font/nunito_semibold</item>
+    </style>
+    <style name="ThemeOverlay.Ohae.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="fontFamily">@font/nunito</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/Ohae.Dialog.Title</item>
+        <item name="materialAlertDialogBodyTextStyle">@style/Ohae.Dialog.Body</item>
+        <item name="buttonBarButtonStyle">@style/Ohae.Dialog.Button</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Ohae.Dialog.Button</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Ohae.Dialog.Button</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Ohae.Dialog.Button</item>
+    </style>
+    <style name="Ohae.Dialog.Title" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:fontFamily">@font/nunito_bold</item>
+        <item name="fontFamily">@font/nunito_bold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Ohae.Dialog.Body" parent="MaterialAlertDialog.Material3.Body.Text">
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="fontFamily">@font/nunito</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+    <style name="Ohae.Dialog.Button" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:fontFamily">@font/nunito_semibold</item>
+        <item name="fontFamily">@font/nunito_semibold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+    <style name="TextAppearance.Ohae.Toolbar.Settings" parent="TextAppearance.Ohae.Toolbar">
+        <item name="android:textSize">24sp</item>
+    </style>
+</resources>

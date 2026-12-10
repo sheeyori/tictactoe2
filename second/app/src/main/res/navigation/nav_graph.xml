@@ -1,0 +1,12 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/nav_graph" app:startDestination="@id/home"><fragment android:id="@+id/home" android:name="com.example.ohae.ui.HomeFragment" android:label="@string/home_label" tools:layout="@layout/fragment_home" /><fragment android:id="@+id/mode" android:name="com.example.ohae.ui.ModeFragment" android:label="@string/mode_label" tools:layout="@layout/fragment_mode" /><fragment android:id="@+id/difficulty" android:name="com.example.ohae.ui.DifficultyFragment" android:label="@string/difficulty_label" tools:layout="@layout/fragment_difficulty" /><fragment android:id="@+id/game" android:name="com.example.ohae.ui.GameFragment" android:label="@string/game_label" tools:layout="@layout/fragment_game" /><fragment android:id="@+id/result" android:name="com.example.ohae.ui.ResultFragment" android:label="@string/result_label" tools:layout="@layout/fragment_result" /><fragment android:id="@+id/stats" android:name="com.example.ohae.ui.StatsFragment" android:label="@string/stats_label" tools:layout="@layout/fragment_stats" /><fragment android:id="@+id/settings" android:name="com.example.ohae.ui.SettingsFragment" android:label="@string/settings_label" tools:layout="@layout/fragment_settings" /><fragment android:id="@+id/rules" android:name="com.example.ohae.ui.RulesFragment" android:label="@string/rules_label" tools:layout="@layout/fragment_rules" />
+    <fragment android:id="@+id/history" android:name="com.example.ohae.ui.HistoryFragment"
+        android:label="@string/history_label" tools:layout="@layout/fragment_history">
+        <argument android:name="historyMode" app:argType="string" android:defaultValue="COMPUTER" />
+    </fragment>
+    <fragment android:id="@+id/match_detail" android:name="com.example.ohae.ui.MatchDetailFragment"
+        android:label="@string/match_detail_label" tools:layout="@layout/fragment_match_detail">
+        <argument android:name="matchId" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/online_lobby" android:name="com.example.ohae.ui.OnlineLobbyFragment" android:label="@string/online_label" tools:layout="@layout/fragment_online_lobby" />
+    <fragment android:id="@+id/online_game" android:name="com.example.ohae.ui.OnlineGameFragment" android:label="@string/online_label" tools:layout="@layout/fragment_online_game" />
+</navigation>
